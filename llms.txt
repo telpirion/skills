@@ -1,0 +1,17 @@
+# telpirion/skills
+
+> Portable Agent Skills curated by Eric Schmidt (@telpirion), organized by domain and compatible with `npx skills add telpirion/skills`.
+
+Live catalog: https://telpirion.com/skills
+
+## Engineering
+
+- [code-review](https://telpirion.com/skills/code-review.md): Pragmatic, low-ego code review standards, Conventional Comments taxonomy, anti-spam rollup rules, engineering/sample-repo/SDK checks, review lifecycle templates, and a deterministic pre-submit rubric (grounded in 2,220 public GitHub PR review comments).
+
+## Writing
+
+- [my-brief-style](https://telpirion.com/skills/my-brief-style.md): Formats research findings into a strictly grounded `<400`-word executive brief with inline citations and three next steps.
+
+## Workflows
+
+- [agent-bus](https://telpirion.com/skills/agent-bus.md): Generic two-machine Markdown handoff bus through a private Google Drive folder using the `gdrive` CLI.

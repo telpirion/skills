@@ -15,6 +15,7 @@ Install an individual skill or the entire collection using the Skills CLI:
 npx skills add telpirion/skills --skill code-review -y
 npx skills add telpirion/skills --skill my-brief-style -y
 npx skills add telpirion/skills --skill agent-bus -y
+npx skills add telpirion/skills --skill microsoft-personal-graph -y
 
 # Install a skill globally
 npx skills add telpirion/skills -g --skill my-brief-style -y
@@ -42,6 +43,7 @@ Concise, structured writing formats.
 Repeatable agent coordination and cross-machine handoff patterns.
 
 * **[`agent-bus`](workflows/agent-bus/SKILL.md)**: Passes Markdown handoff notes between two agent workstations through a private Google Drive folder using the `gdrive` plugin CLI, complete with `/agent-bus` slash-command shorthand and safety guardrails.
+* **[`microsoft-personal-graph`](workflows/microsoft-personal-graph/SKILL.md)**: Connects personal Outlook.com, Hotmail.com, Live.com, and OneDrive.com accounts across multiple aliases via the Microsoft Graph API using zero-dependency OAuth 2.0 Device Code Flow, supporting mail triage, calendar scheduling, recursive OneDrive photo/file inventory, and chunked uploads.
 
 ## Repository layout & frontmatter
 
